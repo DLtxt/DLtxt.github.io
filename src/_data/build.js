@@ -14,6 +14,6 @@ const sha = gitSha();
 export default {
   sha,
   shortSha: sha.slice(0, 7),
-  repo: process.env.GITHUB_REPOSITORY || "DLtxt/website",
+  repo: process.env.GITHUB_REPOSITORY || "DLtxt/DLtxt.github.io",
   year: new Date().getUTCFullYear(),
 };

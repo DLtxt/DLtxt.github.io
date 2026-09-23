@@ -49,16 +49,13 @@ Posts get an advisory-style ID (`DL-2026-001`), numbered by date within each yea
 
 ## Deploy
 
+The site lives at **https://dltxt.github.io/**, served from the `DLtxt/DLtxt.github.io` repository.
 Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it.
 
 One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-The URL depends on the repository name, and both options work without code changes:
-
-| Repository | URL |
-| --- | --- |
-| `DLtxt/website` | https://dltxt.github.io/website/ |
-| `DLtxt/DLtxt.github.io` | https://dltxt.github.io/ |
+The workflow reads the base path from the Pages settings, so the same code also works from a
+project repository (served under `https://dltxt.github.io/<repo>/`) or a custom domain.
 
 ## Customise
 
