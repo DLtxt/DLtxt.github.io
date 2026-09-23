@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+_site/
+
+# Secrets: never commit these (see .githooks/pre-commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.gpg
+id_rsa*
+id_ecdsa*
+id_ed25519*
+.netrc
+.secrets/
+secrets.*
+credentials*.json
+service-account*.json
+
+# Logs and caches
+*.log
+npm-debug.log*
+.npm/
+.cache/
+.eslintcache
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~

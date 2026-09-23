@@ -1,0 +1,67 @@
+---
+layout: layouts/base.njk
+bodyClass: post-page
+---
+{%- set contents = content | toc %}
+{%- set words = content | wordCount %}
+{%- set older = collections.post | getPreviousCollectionItem %}
+{%- set newer = collections.post | getNextCollectionItem %}
+<div class="progress" aria-hidden="true"></div>
+<article class="post">
+  <header class="post__header wrap">
+    <a class="back-link" href="/writing/"><span aria-hidden="true">←</span> All writing</a>
+    <p class="post__meta">
+      <span class="post__id">{{ page | advisoryId(collections.post) }}</span>
+      <time datetime="{{ page.date | isoDateTime }}">{{ page.date | longDate }}</time>
+      <span>{{ content | readingTime }} min read</span>
+      <span>{{ words | thousands }} words</span>
+      <span class="tlp" title="Traffic Light Protocol: may be shared freely">TLP:CLEAR</span>
+    </p>
+    <h1 class="post__title">{{ title }}</h1>
+    {%- if subtitle %}
+    <p class="post__subtitle">{{ subtitle }}</p>
+    {%- endif %}
+    {%- if notice %}
+    <aside class="notice" aria-label="Disclosure">
+      <p class="notice__label">Disclosure</p>
+      {{ notice | md | safe }}
+    </aside>
+    {%- endif %}
+  </header>
+
+  <div class="post__body wrap">
+    {%- if contents.length > 2 %}
+    <nav class="toc" aria-labelledby="toc-title">
+      <p class="toc__title" id="toc-title">Contents</p>
+      <ol>
+        {%- for item in contents %}
+        <li class="toc__item toc__item--h{{ item.level }}"><a href="#{{ item.id }}">{{ item.text }}</a></li>
+        {%- endfor %}
+      </ol>
+    </nav>
+    {%- endif %}
+    <div class="prose">
+      {{ content | safe }}
+    </div>
+  </div>
+
+  <footer class="post__footer wrap">
+    <div class="signoff">
+      <img src="/assets/seal.svg" alt="" width="26" height="47">
+      <p>
+        {{ site.author.name }}, {{ page.date | longDate }}.
+        {%- if substack %}<br>Originally published on <a href="{{ substack }}">Substack</a>.{% endif %}
+      </p>
+    </div>
+    {%- if older or newer %}
+    <nav class="pager" aria-label="More writing">
+      {%- if older %}
+      <a class="pager__link pager__link--older" href="{{ older.url }}"><span class="pager__label">← Older</span><span class="pager__title">{{ older.data.title }}</span></a>
+      {%- endif %}
+      {%- if newer %}
+      <a class="pager__link pager__link--newer" href="{{ newer.url }}"><span class="pager__label">Newer →</span><span class="pager__title">{{ newer.data.title }}</span></a>
+      {%- endif %}
+    </nav>
+    {%- endif %}
+  </footer>
+</article>

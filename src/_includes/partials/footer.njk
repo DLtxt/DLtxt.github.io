@@ -1,0 +1,16 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <img class="site-footer__seal" src="/assets/seal.svg" alt="" width="22" height="40">
+    <div class="site-footer__text">
+      <p>© {{ build.year }} {{ site.author.name }} ·
+        <a href="/feed.xml">RSS</a>
+        {%- if site.links.substack %} · <a href="{{ site.links.substack }}">Substack</a>{% endif %}
+        {%- if site.links.github %} · <a href="{{ site.links.github }}">GitHub</a>{% endif %}
+        {%- if site.links.linkedin %} · <a href="{{ site.links.linkedin }}">LinkedIn</a>{% endif %}
+        {%- if site.links.email %} · <a href="mailto:{{ site.links.email }}">Email</a>{% endif %}
+      </p>
+      <p class="site-footer__meta">No trackers, cookies or third-party scripts.
+        {%- if build.shortSha %} Build <a href="https://github.com/{{ build.repo }}/commit/{{ build.sha }}">{{ build.shortSha }}</a>.{% endif %}</p>
+    </div>
+  </div>
+</footer>

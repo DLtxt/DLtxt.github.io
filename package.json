@@ -1,0 +1,19 @@
+{
+  "name": "dltxt-site",
+  "private": true,
+  "type": "module",
+  "description": "Devin Li — writing on AI, cybersecurity and geopolitics.",
+  "scripts": {
+    "start": "eleventy --serve --quiet --port=4800",
+    "build": "eleventy",
+    "clean": "rm -rf _site"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.6",
+    "@11ty/eleventy-plugin-syntaxhighlight": "5.0.2",
+    "image-size": "2.0.4"
+  }
+}

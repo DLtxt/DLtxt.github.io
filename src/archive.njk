@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+permalink: /writing/
+title: Writing
+description: Essays and analysis by Devin Li on AI, cybersecurity and geopolitics.
+---
+<section class="section section--first wrap" aria-labelledby="archive-title">
+  <header class="page-head">
+    <p class="kicker">Archive · {{ collections.post.length }} {{ "entry" if collections.post.length == 1 else "entries" }}</p>
+    <h1 class="page-head__title" id="archive-title">Writing</h1>
+    <p class="page-head__lede">Essays and analysis on AI, cybersecurity and geopolitics. New posts are also published to the <a href="/feed.xml">RSS feed</a>.</p>
+  </header>
+  {%- for group in collections.post | reverse | groupByYear %}
+  <section class="year-group" aria-labelledby="y{{ group.year }}">
+    <h2 class="year-group__title" id="y{{ group.year }}">{{ group.year }}</h2>
+    {% set posts = group.items %}
+    {% include "partials/post-list.njk" %}
+  </section>
+  {%- endfor %}
+</section>

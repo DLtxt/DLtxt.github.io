@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+# Refuses commits that look like they contain secrets.
+# Enable once per clone:   git config core.hooksPath .githooks
+# False positive? Check it really isn't a secret, then: git commit --no-verify
+set -euo pipefail
+
+fail=0
+
+# 1. Files that should never be committed.
+while IFS= read -r -d '' file; do
+  name=$(basename "$file")
+  case "$name" in
+    .env.example) ;;
+    .env | .env.* | *.pem | *.key | *.p12 | *.pfx | *.jks | *.keystore | id_rsa* | id_ecdsa* | id_ed25519* | .netrc)
+      echo "✗ $file: this kind of file holds credentials or keys"
+      fail=1
+      ;;
+  esac
+done < <(git diff --cached --name-only --diff-filter=ACMR -z)
+
+# 2. Secret-looking strings in the lines being added.
+patterns=(
+  '-----BEGIN ([A-Z]+ )?PRIVATE KEY-----'
+  'AKIA[0-9A-Z]{16}'
+  'gh[pousr]_[A-Za-z0-9]{36,}'
+  'github_pat_[A-Za-z0-9_]{50,}'
+  'sk-ant-[A-Za-z0-9_-]{20,}'
+  'sk-(proj-)?[A-Za-z0-9]{32,}'
+  'xox[abprs]-[A-Za-z0-9-]{10,}'
+  'AIza[0-9A-Za-z_-]{35}'
+  '_authToken[[:space:]]*='
+  '(api[_-]?key|secret|passw(or)?d|token)["'\'']?[[:space:]]*[:=][[:space:]]*["'\''][^"'\''[:space:]]{12,}'
+)
+added=$(git diff --cached -U0 --diff-filter=ACMR | grep -E '^\+' | grep -vE '^\+\+\+ ' || true)
+for pattern in "${patterns[@]}"; do
+  if matches=$(printf '%s\n' "$added" | grep -Ei -- "$pattern"); then
+    echo "✗ possible secret (matches: $pattern)"
+    printf '%s\n' "$matches" | cut -c1-110 | sed 's/^/    /'
+    fail=1
+  fi
+done
+
+if ((fail)); then
+  echo
+  echo "Commit blocked. Remove the secret (and rotate it if it was real), or use --no-verify for a false positive."
+  exit 1
+fi
