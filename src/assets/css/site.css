@@ -339,14 +339,21 @@ p, li, dd { text-wrap: pretty; }
 .hero__text { width: fit-content; pointer-events: auto; }
 
 .hero__title {
-  margin: 0.9rem 0 0;
+  margin: 0;
   font: 600 clamp(2.1rem, 4.5vw, 3.1rem)/1.1 var(--font-display);
   letter-spacing: -0.025em;
 }
 
+.hero__sub {
+  margin: 0.75rem 0 0;
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .hero__text > * { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-  .hero__title { animation-delay: 0.08s; }
+  .hero__sub { animation-delay: 0.08s; }
 }
 @keyframes rise {
   from { opacity: 0; transform: translateY(12px); }

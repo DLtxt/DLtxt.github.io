@@ -2,8 +2,8 @@
 export default {
   title: "Devin Li",
   handle: "dltxt",
-  tagline: "AI, cybersecurity & geopolitics",
-  description: "Devin Li writes about AI, cybersecurity and geopolitics.",
+  tagline: "AI, geopolitics & security",
+  description: "Devin Li writes about AI, geopolitics and security.",
   lang: "en",
   // Scheme + host only. The deploy workflow sets this from the GitHub Pages
   // config; the sub-path (if any) comes from Eleventy's --pathprefix.
