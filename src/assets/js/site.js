@@ -20,7 +20,7 @@ function setTheme(theme, x, y) {
   const apply = () => {
     root.dataset.theme = theme;
     try {
-      localStorage.setItem("theme", theme);
+      localStorage.setItem("theme-v2", theme);
     } catch {}
     syncThemeUi();
     document.dispatchEvent(new CustomEvent("theme:change", { detail: { theme } }));

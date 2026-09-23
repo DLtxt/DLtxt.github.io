@@ -1,9 +1,7 @@
 <footer class="site-footer">
   <div class="wrap site-footer__inner">
-    <img class="site-footer__seal" src="/assets/seal.svg" alt="" width="22" height="40">
     <div class="site-footer__text">
-      <p>© {{ build.year }} {{ site.author.name }} ·
-        <a href="/feed.xml">RSS</a>
+      <p>© {{ build.year }} {{ site.author.name }}
         {%- if site.links.substack %} · <a href="{{ site.links.substack }}">Substack</a>{% endif %}
         {%- if site.links.github %} · <a href="{{ site.links.github }}">GitHub</a>{% endif %}
         {%- if site.links.linkedin %} · <a href="{{ site.links.linkedin }}">LinkedIn</a>{% endif %}

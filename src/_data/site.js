@@ -3,7 +3,7 @@ export default {
   title: "Devin Li",
   handle: "dltxt",
   tagline: "AI, cybersecurity & geopolitics",
-  description: "Devin Li writes about AI, cybersecurity and geopolitics: frontier and open-weight models, offensive cyber capability, and the policy that has to catch up.",
+  description: "Devin Li writes about AI, cybersecurity and geopolitics.",
   lang: "en",
   // Scheme + host only. The deploy workflow sets this from the GitHub Pages
   // config; the sub-path (if any) comes from Eleventy's --pathprefix.
@@ -12,7 +12,7 @@ export default {
     name: "Devin Li",
     roles: [
       { title: "AI Security Engineer", org: "Robinhood" },
-      { title: "ML Security Researcher", org: "Tsinghua University" },
+      { title: "ML Researcher", org: "Tsinghua University" },
     ],
   },
   links: {

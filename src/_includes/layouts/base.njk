@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.lang }}" data-theme="dark">
+<html lang="{{ site.lang }}" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,8 +12,8 @@
 <meta name="description" content="{{ pageDescription }}">
 <meta name="author" content="{{ site.author.name }}">
 <link rel="canonical" href="{{ canonical }}">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0d0c0b">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3eee3">
 <script>{{ csp.themeInit | safe }}</script>
 <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v={{ build.shortSha }}">
@@ -24,7 +24,6 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{{ title or site.title }}">
 <meta property="og:description" content="{{ pageDescription }}">

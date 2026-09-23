@@ -4,7 +4,7 @@
 import { createHash } from "node:crypto";
 
 const themeInit =
-  'try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}';
+  'try{var t=localStorage.getItem("theme-v2");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}';
 
 const sha256 = (s) => `'sha256-${createHash("sha256").update(s).digest("base64")}'`;
 

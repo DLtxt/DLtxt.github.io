@@ -7,16 +7,8 @@ scripts: [land.js]
   <div class="wrap hero__inner">
     <div class="hero__text">
       <p class="kicker">AI · Cybersecurity · Geopolitics</p>
-      <h1 class="hero__name">Devin Li</h1>
-      <p class="hero__lede">I write about AI, cybersecurity and geopolitics: how frontier and open-weight models change who gets to be an attacker, and what defenders and policymakers should do about it.</p>
+      <h1 class="hero__title">Hi, I’m Devin</h1>
     </div>
-    <figure class="epigraph">
-      <blockquote lang="zh-Hant"><p>千丈之堤，<br>以螻蟻之穴潰。</p></blockquote>
-      <figcaption>
-        <span class="epigraph__en">“A dike a thousand <i>zhang</i> long is breached through the burrows of ants.”</span>
-        <span class="epigraph__src">Han Feizi, ch. 21</span>
-      </figcaption>
-    </figure>
   </div>
   <div class="hero__land" aria-hidden="true">
     {% include "partials/landscape.html" %}
@@ -26,7 +18,6 @@ scripts: [land.js]
 <section class="section wrap" id="writing" aria-labelledby="writing-title">
   <header class="section__head">
     <h2 class="section__title" id="writing-title"><span class="section__num">01</span>Writing</h2>
-    <a class="section__aside" href="/feed.xml">Subscribe via RSS</a>
   </header>
   {% set posts = collections.post | reverse %}
   {% include "partials/post-list.njk" %}
@@ -55,13 +46,8 @@ scripts: [land.js]
           {%- if site.links.github %}<li><a href="{{ site.links.github }}">GitHub</a></li>{% endif %}
           {%- if site.links.linkedin %}<li><a href="{{ site.links.linkedin }}">LinkedIn</a></li>{% endif %}
           {%- if site.links.email %}<li><a href="mailto:{{ site.links.email }}">{{ site.links.email }}</a></li>{% endif %}
-          <li><a href="/feed.xml">RSS</a></li>
         </ul>
       </dd>
-    </div>
-    <div class="spec__row">
-      <dt>The seal</dt>
-      <dd><span class="cjk" lang="zh-Hant">矛盾</span> (máo dùn), “spear and shield”. Han Feizi tells of a merchant who sold a spear that could pierce any shield, and a shield no spear could pierce. The word now means <i>contradiction</i>.</dd>
     </div>
     <div class="spec__row">
       <dt>This site</dt>

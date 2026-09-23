@@ -4,7 +4,7 @@
 
 Each ridge is its own <svg> layer so assets/js/land.js can move them at different depths.
 Tweak `LAYERS` (peak positions/heights), `FOG` or `SUN`, then re-run. Colours come from the
---ridge-* / --seal / --bg / --fog tokens in site.css, so both themes follow automatically.
+--ridge-* / --cinnabar / --bg / --fog tokens in site.css, so both themes follow automatically.
 If you move the sun, update SUN in assets/js/land.js; the day-time resting spot is set by
 --sun-rest-x/--sun-rest-y in site.css.
 """

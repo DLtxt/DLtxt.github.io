@@ -62,7 +62,7 @@ project repository (served under `https://dltxt.github.io/<repo>/`) or a custom 
 | What | Where |
 | --- | --- |
 | Name, bio, roles, links (empty links are hidden) | `src/_data/site.js` |
-| Homepage copy and epigraph | `src/index.njk` |
+| Homepage copy | `src/index.njk` |
 | Colours, type, spacing (tokens at the top) | `src/assets/css/site.css` |
 | Mountains and sun (shapes) | `scripts/landscape.py` (regenerates `src/_includes/partials/landscape.html`) |
 | Mountains and sun (parallax, dragging the sun to switch themes) | `src/assets/js/land.js` |
