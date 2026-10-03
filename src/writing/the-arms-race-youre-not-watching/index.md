@@ -5,7 +5,6 @@ date: 2026-05-08T05:12:15Z
 description: "Two of the biggest AI labs in the world have now officially entered the cybersecurity space with dedicated frontier models — and while neither is available to the general public, their existence alone is reshaping how the industry thinks about vulnerability discovery."
 notice: |
   **Disclaimer: all information presented is publicly available (see resources below) and this article contains no proprietary information from any company or organization.**
-substack: https://dltxt.substack.com/p/the-arms-race-youre-not-watching
 ---
 
 There's a quiet arms race happening right now, and instead of building missiles or launching satellites. This race is more discreet, and more complex than ever. No longer are nation states the sole actor in the race’s outcome but held at the helm of private companies and organizations.

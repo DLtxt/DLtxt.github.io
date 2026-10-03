@@ -7,7 +7,6 @@ notice: |
   **Disclaimer: all information presented is publicly available (see resources below) and this article contains no proprietary information from any company or organization.**
 
   **Various LLM agents are used to refine and polish the works produced. See Sources and agentic workflow chart below.**
-substack: https://dltxt.substack.com/p/kimi-k3-64-accelerators-and-no-killswitch
 ---
 
 Just a few months ago, the world was so concerned of the possibility that a Mythos grade model would be accessible to the public that Anthropic, along with American tech giants, formed project glasswing with the sole purpose of fixing zero-day vulnerabilities found by its frontier AI models. Now, the scenario they feared the most just became reality, but there’s a catch. On 26 July 2026, Moonshot AI uploaded 1.56 terabytes to Hugging Face. Kimi K3, the largest open-weight model, was released. It is a MoE LLM of 2.8 trillion parameters, 896 experts with 16 active per token, a one-million-token context window.

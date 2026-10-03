@@ -16,7 +16,6 @@ export default {
     ],
   },
   links: {
-    substack: "https://dltxt.substack.com",
     github: "https://github.com/DLtxt",
     linkedin: "",
     email: "",

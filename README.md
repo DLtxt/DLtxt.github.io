@@ -1,8 +1,7 @@
 # Devin Li: writing on AI, cybersecurity & geopolitics
 
-Personal site and blog, migrated from [dltxt.substack.com](https://dltxt.substack.com).
-It's a static site built with [Eleventy](https://www.11ty.dev) and deployed to GitHub Pages by
-GitHub Actions.
+Personal site and blog: a static site built with [Eleventy](https://www.11ty.dev) and deployed
+to GitHub Pages by GitHub Actions.
 
 ## Run it locally
 
