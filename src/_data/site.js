@@ -10,14 +10,10 @@ export default {
   origin: process.env.SITE_ORIGIN || "http://localhost:4800",
   author: {
     name: "Devin Li",
-    roles: [
-      { title: "AI Security Engineer", org: "Robinhood" },
-      { title: "ML Researcher", org: "Tsinghua University" },
-    ],
   },
   links: {
     github: "https://github.com/DLtxt",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/devin-li-aa60ab1b9/",
     email: "",
   },
 };
